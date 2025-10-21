@@ -1,0 +1,11 @@
+# Necessary steps to install tenserfow and keras using  powershell:
+
+conda install -c conda-forge tensorflow
+pip install tensorflow
+import tensorflow as tf
+from tensorflow import keras
+#verify installation 
+import tensorflow as tf
+print(tf.__version__)
+
+
